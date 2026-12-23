@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T18:54:13+00:00",
+  "source": "Google Play",
+  "device": "tv",
+  "country": "US",
+  "apps": [
+    {
+      "packageName": "com.disney.disneyplus",
+      "title": "Disney+ - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/AEX_3Bk5_SEZfR4fUcJsWiyqW_RRVcLED9AM2HMUVHAPVTZhZHfP2q3M35mRe4LtCXlb712DtkKwkZa_nJ-0=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.disney.disneyplus&hl=en_US&gl=US",
+      "description": "Stream and download your favorite movies, TV shows & Originals on Disney+"
+    },
+    {
+      "packageName": "com.wbd.stream",
+      "title": "HBO Max: Stream TV & Movies - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/wKJ5hN5CmSBWXPBVYYuRENzcEVb7FB6NyibjKqPT4SB0eoZ7Fww2jq-OhUDCxEPGALrSekQaazrHLSBwVb6T4A=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.wbd.stream&hl=en_US&gl=US",
+      "description": "Watch hit original series, films, reality, and more on HBO Max."
+    },
+    {
+      "packageName": "com.google.android.apps.youtube.unplugged",
+      "title": "YouTube TV: Live TV & more - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/BBn7cxpTAs4Mv40FpUFRTV1QtB1QSfKJv79seHd86_t7SoTQR_cj5lewhpvC5nQuneiam_G08ZNY8qvcjE-6Fg=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.unplugged&hl=en_US&gl=US",
+      "description": "Try it FREE! Watch live TV from 100+ channels including news, sports, and shows."
+    },
+    {
+      "packageName": "com.crunchyroll.crunchyroid",
+      "title": "Crunchyroll: Anime Streaming - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/FUEOotGzxEZqItvGGov0YBiOhZBCACxCM6kF37OtpWrCG9H6EyxSeY2G8PDXQGueLxlxtL3Xr0fbkvXaQ67NLg=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.crunchyroll.crunchyroid&hl=en_US&gl=US",
+      "description": "World’s largest dedicated anime library"
+    },
+    {
+      "packageName": "com.bydeluxe.d3.android.program.starz",
+      "title": "STARZ - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/TQRIRBXk3GFDHxa8FTNKbxFT_Qn7Xa89HkeJRCQugyuoBJLKyP4e_3UUl9SbLnJicB69Jpxaj_n286GMp7Vu=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.bydeluxe.d3.android.program.starz&hl=en_US&gl=US",
+      "description": "Bold original series & hit movies that don't hold back."
+    },
+    {
+      "packageName": "air.com.vudu.air.DownloaderTablet",
+      "title": "Fandango - Movies, TV & Sports - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/_EPRmQipVVgOF1G00HKLz1HsbZl6IZMGL89SJlpJADC3Psh8p9nXtPkfQHzk247BZ5QsJD_U8-f_NStyIzMsxGo=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=air.com.vudu.air.DownloaderTablet&hl=en_US&gl=US",
+      "description": "Stream Movies, TV & Sports"
+    },
+    {
+      "packageName": "com.sling",
+      "title": "Sling: Live TV + Freestream - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/C_rcMdbOPSfHMqzhuP3QD3ygAPXdono-spM-BhOfQ7vL1BC_CHeQ0Vxvp3YxaTMqr0-hAi2PHl1JKxAfsc7bjw=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.sling&hl=en_US&gl=US",
+      "description": "Stream live sports, news & movies. Customizable plans, no long-term contracts."
+    },
+    {
+      "packageName": "com.philo.philo.google",
+      "title": "Philo: Shows, Movies, Live TV. - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/Hsm7xvQDooPBlDgREFPKOqWEh_VIo5yDyuHOLuzuFVPnNxVz7pN5uPVG0HN8vJFs7Jq6ez_cES-N_9xQ9kj9OQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.philo.philo.google&hl=en_US&gl=US",
+      "description": "Philo: Live TV with Bravo, plus HBO Max access, discovery+, AMC+ & All Reality."
+    },
+    {
+      "packageName": "com.viki.android",
+      "title": "Viki: Asian Dramas & Movies - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/UEsYcM2VWWJOW1GfrzMPVVReav7gf2TKQVYPr_H-rAKc8FPv0DrxVYGAk-4M3aQ_BXrwg0gRaoFK6dT_BOU_tQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.viki.android&hl=en_US&gl=US",
+      "description": "Watch KDrama, Chinese Drama, Japanese Shows, Movies, Variety Shows"
+    },
+    {
+      "packageName": "com.sm.SlingGuide.Dish",
+      "title": "DISH Anywhere - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/aUGr-vcGMP2DYGQDqZxN2fGsWe5UWsU2SE7kooLkFcmkvcr7b41AfCycseUR_dJ-M3jFhoeO_7atSFoCcp7hRQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.sm.SlingGuide.Dish&hl=en_US&gl=US",
+      "description": "Enjoy your favorite live or recorded programs anytime, anywhere."
+    },
+    {
+      "packageName": "com.mubi",
+      "title": "MUBI: Curated Cinema - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/f7UN9R1kr-o-rTI1-TQqTGfRTho4L0vpzchlCNtx6czDYF6xfD7GeYR0hU5eh-Kt56prlw6tHOKQUcb9-FPC21I=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.mubi&hl=en_US&gl=US",
+      "description": "Endlessly unexpected. Thoughtfully curated. Stream beautiful cinema."
+    },
+    {
+      "packageName": "com.cbs.ott",
+      "title": "Paramount+ - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/O5QHZxy2pkxwHrjU3Omd_1jdIYk_pZQexy2VVEDBDhaXgNhvZV7wjhfN_0kLUrQfCKFsaGbQbVm8usyrc-yBGhI=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cbs.ott&hl=en_US&gl=US",
+      "description": "Stream exclusive originals, hit movies, live sports and so much more."
+    },
+    {
+      "packageName": "com.fubo.firetv.screen",
+      "title": "Fubo: Watch Live TV & Sports - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/rb_cSrFr8yJf5qN6SwkPzKxAJiXQsC8qBGJzUvId00qe9X3DJu1ty2Jriy-jZvVgUdePqQUIq01k2hQrK-ub=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.fubo.firetv.screen&hl=en_US&gl=US",
+      "description": "350+ Live TV Channels. Stream NFL and CFB on ESPN, ABC, CBS, FOX, NBC & more. ."
+    },
+    {
+      "packageName": "com.hulu.livingroomplus",
+      "title": "Hulu for Android TV - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/x-b0Dt61tgA4qii40Nmj0QMabrv2LtmZcn51Yu866Cb4dAL98BuyOG7fYtPSoT302LKaBh7fnHdhCqFLc_pjvQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.hulu.livingroomplus&hl=en_US&gl=US",
+      "description": "Discover movies, stream your favorite Hulu Originals & watch TV shows you love"
+    },
+    {
+      "packageName": "com.netflix.ninja",
+      "title": "Netflix - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/ndMigyoaH5k4aZ5GyIHj5ZNXEJQ_YTkcCByrX-m-IZE1xGJYfQZ9Hr3u1rFDK3EByo4VcDtBohg0Aqp3d3SW0Jo=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.netflix.ninja&hl=en_US&gl=US",
+      "description": "Netflix is the leading subscription service for watching TV episodes and movies."
+    },
+    {
+      "packageName": "com.yupptv.androidtv",
+      "title": "YuppTV Android TV: Live TV IPL - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/dGtBm6Sx0iq94l4mQPZRaXnumPO3cYDrX-CiPaZuLhJ70rss3nahxTRuLThIudfHhy1zv_T5okUK-DYjZ1HBIQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.yupptv.androidtv&hl=en_US&gl=US",
+      "description": "Watch Indian TV, Shows, Movies, TATA IPL 2026 Live on internet-enabled devices."
+    },
+    {
+      "packageName": "com.plexapp.android",
+      "title": "Plex: Find Movies & TV Shows - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/0-rSvTIYVEveysANiSS5FITkkD-kpe6TG91nJRy7ht2J0BHlPWXiGaMcDRYUOwTVuZsE4-HyI-qSL0KkNEvQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.plexapp.android&hl=en_US&gl=US",
+      "description": "Watch tons of movies & TV shows at no cost and see what's trending in streaming."
+    },
+    {
+      "packageName": "org.videolan.vlc",
+      "title": "VLC for Android - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/BG5YwziGHjh0wvWg6VO9c3iprYa3vFww1CnNqPvFszUVxcY4yB29dy7t2jsLwwI4jAqX08_--12FmMxgNG1JFg=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=org.videolan.vlc&hl=en_US&gl=US",
+      "description": "VLC for Android is the best open source video and music player, fast and easy!"
+    },
+    {
+      "packageName": "com.fox.foxone",
+      "title": "FOX One: Live News, Sports, TV - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/ebCaN5awfvgyVRQ2mgjbp1gcoPaMttdHOe-cM1KXEw2jZe2HHbomLpcKjNswM8yKc4qXGtCLNyZnmraY0AZhhCQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.fox.foxone&hl=en_US&gl=US",
+      "description": "Everything FOX in one place. Watch the NFL, college basketball, shows and more."
+    },
+    {
+      "packageName": "org.pbskids.video",
+      "title": "PBS KIDS Video - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/VDvMUAdTuYy1Wqp0N_1mYEbBwBzQvEKhUyH5hu1qBASuQEdqm9W5OGgwry8HlChVvts7GAAo4KtA8EX7CQGPvQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=org.pbskids.video&hl=en_US&gl=US",
+      "description": "Educational TV shows, movies & songs for children. Stream, download, & watch."
+    },
+    {
+      "packageName": "com.dailymotion.dailymotion",
+      "title": "Dailymotion Social Video App - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/YSnvDiGQxdeHM6Z_DV2QqI4u-IJGXdSvR7YRyf9zNP8KoxyGWkmJYGVdMrXAVEUqOABZStlzfJjOrR3JV5n-=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.dailymotion.dailymotion&hl=en_US&gl=US",
+      "description": "Watch, chat, have fun"
+    },
+    {
+      "packageName": "com.foodnetwork.watcher",
+      "title": "Food Network GO - Live TV - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/T6sLhPvVjiR5SDu1cTERwVA14m33yjtsUMrYMgM-8obU-tz3ImaSlSCAd8frk14w3b8mcB1rvs4oMmUf-uOj=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.foodnetwork.watcher&hl=en_US&gl=US",
+      "description": "Watch your favorite Food Network shows and more from up to 14 networks."
+    },
+    {
+      "packageName": "com.hgtv.watcher",
+      "title": "HGTV GO-Watch with TV Provider - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/AvhEjjoiX4zAiR2eL9w4WmPj92csoCfIJ5nigRk-IRU-8cLEzbdOhcxJIgu0fZ2ovEfByR_Pau6_lPaGH_jkLA=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.hgtv.watcher&hl=en_US&gl=US",
+      "description": "Catch up with your favorite HGTV shows and more from up to 14 networks."
+    },
+    {
+      "packageName": "com.travelchannel.watcher",
+      "title": "Travel Channel GO - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/9xVeBCu5L9xA-DLmBSRkRaHTI-KeZ7dOFBk8HAZgAQsZa_pY5sc6QGbsxWB9MWJtiAOT0gFsju1PEaPx3r2rQFw=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.travelchannel.watcher&hl=en_US&gl=US",
+      "description": "Watch your favorite Travel Channel shows and more from up to 14 networks."
+    },
+    {
+      "packageName": "com.espn.score_center",
+      "title": "ESPN - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/XIEJt2LPHOV3O2cSEw7vbPGY0phcSY9CNeBj9GI8LvvlQoATs6iC6t7bU5tMk9nBduJXaNIp-J39j0D51fJw=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.espn.score_center&hl=en_US&gl=US",
+      "description": "Get scores, news, alerts & watch live sports"
+    },
+    {
+      "packageName": "com.gotv.nflgamecenter.us.lite",
+      "title": "NFL - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/dQDEgXGTpwMf87NioCeSnVC3-996Ybj_vX__qbY0-HcWb7xznh4kNBBsq9_v9rVFYRzKft7g8jByQwXGgmCS=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.gotv.nflgamecenter.us.lite&hl=en_US&gl=US",
+      "description": "Keep up with the season with the official app of the NFL!"
+    },
+    {
+      "packageName": "com.bamnetworks.mobile.android.gameday.atbat",
+      "title": "MLB - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/RYGN6NpWoVnfgzFkganzw91uBa5VLTr0JRrkXrD8wjbRZtaMNgTobwKUqZ72sjzZhIUWfkrzumokFrMcK18F=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.bamnetworks.mobile.android.gameday.atbat&hl=en_US&gl=US",
+      "description": "The official app of Major League Baseball. Get Gameday, scores, news, and more."
+    },
+    {
+      "packageName": "com.nhl.gc1112.free",
+      "title": "NHL - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/xmFhV4olyZWECmGgZo7a0k1UIcqUimBtSrpSKkNtXRe2PCVdBXG-y8IkSBS4kt8y9rk-GSvK3TrT5aXOUlAfpA=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.nhl.gc1112.free&hl=en_US&gl=US",
+      "description": "Your Home for Hockey"
+    },
+    {
+      "packageName": "com.neulion.smartphone.ufc.android",
+      "title": "UFC - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/7p6OfF1-poXPplG5Rz8MOz0-z_JhC0eCGDRx3WrlT8FsQ51xebERnwg7UxkO4uSUS4tgo7316O3P8ZXm8fRU=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.neulion.smartphone.ufc.android&hl=en_US&gl=US",
+      "description": "Watch live events on PAY-PER-VIEW or UFC FIGHT PASS, & find the latest UFC news!"
+    },
+    {
+      "packageName": "com.nbcsports.apps.tv",
+      "title": "NBC Sports - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/h4qaPbrHyp1oj1JhopM-rjQTari86wAE7fm3pZMjp2Tnwhp9VEfvcl1hZuvnNiu5sLydLn7R5_T-NZxO1gVy=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.nbcsports.apps.tv&hl=en_US&gl=US",
+      "description": "Watch LIVE sporting events, Sunday Night Football and your favorite NBC TV shows"
+    },
+    {
+      "packageName": "com.foxnews.android",
+      "title": "FOX News - Daily Breaking News - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/GwAHVsRe0v-xSnGA9vsDLcxotA3-R_OKQyltpOXbSMUYjWCaqhvVgbIO6ONmcLn_xPp-lD0FX8sdRZ_Bz9mS=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.foxnews.android&hl=en_US&gl=US",
+      "description": "Watch the latest daily US & world reports live, with national & global updates"
+    },
+    {
+      "packageName": "com.zumobi.msnbc",
+      "title": "NBC News: Breaking News & Live - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/bOkXPiSfJj6ovB9VFS649GT2zeMBEqwQtEhTZKGjhLbVgxs9_Z9CpjqifoBREXabzSh0BrHexPLzEvQwJzWH0Q=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.zumobi.msnbc&hl=en_US&gl=US",
+      "description": "Breaking news alerts, election results, politics news, live video from NBC News."
+    },
+    {
+      "packageName": "com.cnbc.client",
+      "title": "CNBC: Business & Stock News - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/rX9Jqii8LtFrM56bHzt_gIzb40iQRGnQ31PDnDfU2rruEQB0tl487mPizqgyKJoL8BrTE5SstF6gmH6tpKRG=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cnbc.client&hl=en_US&gl=US",
+      "description": "The world leader in breaking business news & real-time financial market coverage"
+    },
+    {
+      "packageName": "com.abc.abcnews",
+      "title": "ABC News: Live & Breaking - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/K8w8Wg_TLVd8JM6VyhEFYSQtOMvPIbW-gGcZ2h2MploGS_yiA5-HNGlqNwSulHjfeEhWiTJj0d5okT2-kvl1LyY=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.abc.abcnews&hl=en_US&gl=US",
+      "description": "Get daily news, the latest breaking news, vertical video, alerts & live TV"
+    },
+    {
+      "packageName": "com.haystack.android",
+      "title": "Haystack News: Local TV News - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/seV-WipwWqxOJBztnUD9udxKCim5BKYfAT0v5-MCFT64UONRef8HyioDWM-MqgyhSy4JEZzbqJf-yqhyFzRZuQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.haystack.android&hl=en_US&gl=US",
+      "description": "400+ News Channels. Local, Live & World Coverage. All the News in Just One Click"
+    },
+    {
+      "packageName": "com.usatoday.android.news",
+      "title": "USA TODAY: US & Breaking News - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/9-bSowPL5-gly1_zGrGQTUMowN0ujwd519SmeKJENjOUlB5iCgLhHM6FQgdkerQJf9SngWHLyno_mm_upQcm=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.usatoday.android.news&hl=en_US&gl=US",
+      "description": "See the latest headlines, breaking, world and local news from USA TODAY."
+    },
+    {
+      "packageName": "ca.cbc.mobile.android.cbcnewsandroidwebview",
+      "title": "CBC News: Breaking & Local - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/c2T6jGsKyjnreRfsi7jPBDOMq65fdzfe2wqscanFsDXFwoayteG0AoAgeTz_jGT_Wxtprr3GN6ifte7ITAC0_Q=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=ca.cbc.mobile.android.cbcnewsandroidwebview&hl=en_US&gl=US",
+      "description": "National, World & Sports News"
+    },
+    {
+      "packageName": "com.bloomberg.btva",
+      "title": "Bloomberg - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/GCa4PezmBubZ0n8Lt5HqPY3mGEcGk3JBtAqOgziPLcpqE6hZfElPof_MH0IPh2L5hQDvy87CknFL0UzvVJSSfQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.bloomberg.btva&hl=en_US&gl=US",
+      "description": "Gain instant access to Bloomberg TV and Bloomberg Originals."
+    },
+    {
+      "packageName": "com.cbsnews.ott",
+      "title": "CBS News - Live Breaking News - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/mz90qhJbH4zP7fMS0eNJq3AXWSK7t3gd5I78DLjOxIhllzGbSXhlDtw0zWLef-rnd03uvpBzCVg1nkHtMHHloQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cbsnews.ott&hl=en_US&gl=US",
+      "description": "Watch the CBS News 24/7 live stream for breaking news & in-depth reporting."
+    },
+    {
+      "packageName": "com.cnn.mobile.android.tv",
+      "title": "CNN - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/2eJZirxpTLkFkjpPMLl4CG-JGRAoS0wQSpSvat1BlQsVTKOMHWUPIVpV-ExrhuLiOdH_EjZxcrE9b7zYNU54og=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cnn.mobile.android.tv&hl=en_US&gl=US",
+      "description": "Watch CNN, CNN International & HLN to stay informed on the day’s breaking news."
+    },
+    {
+      "packageName": "com.newsy",
+      "title": "Scripps News - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/gAH0TdiRIi2QZzsN1NkaPBJgL3u-WVoDss3bipN6LTiA1od1iw6u_o1BPepPAER-aMHAQsOYz5nwL33YH0QWAA=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.newsy&hl=en_US&gl=US",
+      "description": "Headlines. Breaking news. Award-winning investigations. On-the-ground reporting."
+    },
+    {
+      "packageName": "com.pelmorex.WeatherEyeAndroid.tv",
+      "title": "The Weather Network TV App - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/2TdE6gjQOgsXJ3pkjugRmiCUSjej7WZKgw-E8rCbtUyl1DDksAqCj6tz5Lf8gNYhcRlFXithrATm9Q31hbae=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.pelmorex.WeatherEyeAndroid.tv&hl=en_US&gl=US",
+      "description": "The Weather Network TV App - Your weather when it really matters"
+    },
+    {
+      "packageName": "com.onepeloton.callisto",
+      "title": "Peloton - Fitness & Workouts - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/tCjB7IdFfDyJTX_o0vG94xVhHJGhGX9THy4s9rxr5dFneyFnFAld-gvoiqlK5Hbn98ARckQen25WUcZEQ3zJ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.onepeloton.callisto&hl=en_US&gl=US",
+      "description": "Achieve your fitness goals: Strength, cardio & ab workouts at the gym or at home"
+    },
+    {
+      "packageName": "com.fiton.android",
+      "title": "FitOn Workouts & Fitness Plans - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/ZL-SVNiusuQupZyqz5bUxAx3i-Gr6cRwxQs9OV9Sz1AwCSwhecXA5VlYErJiZlRYkYS86Wbo2Y2EvtKnAlZ-=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.fiton.android&hl=en_US&gl=US",
+      "description": "Sweat and get fit with HIIT, barre, cardio, yoga & more"
+    },
+    {
+      "packageName": "com.beachbody.bod",
+      "title": "BODi Fitness, Workouts, & Gym - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/dKo9PT54fFn6LMISJna1iXfjnpJ6LlncK59-4K-hPRvw7kp4T-rNBlbIK37DkudStY-gqthxW0NfDYwLCmJa=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.beachbody.bod&hl=en_US&gl=US",
+      "description": "Exercise for health and weight loss- home workout planner (formerly Beachbody)"
+    },
+    {
+      "packageName": "com.equinoxfitness.equinox",
+      "title": "Equinox+ - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/RdLxhDqOvlG73KBXarWl9BHXUp7HCowy3HPaFDI7xkBwAhHTAGrVkCkwI4eQhGGnk6MpUo5F9Z-qfSZwhwUcig=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.equinoxfitness.equinox&hl=en_US&gl=US",
+      "description": "Health & Fitness"
+    },
+    {
+      "packageName": "com.bodbot.trainer",
+      "title": "BodBot AI Workout Planner - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/RG5KMy8DcQpppTPnS8r9jujj7XGUpbZ1kGcb3xyBO7Y-04Cm44Y4IjqojGRz7mnTXiTGqt8GMTR8RlXd0jXAOw=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.bodbot.trainer&hl=en_US&gl=US",
+      "description": "The most advanced AI fitness app ever. Intelligent, adaptive workout planning."
+    },
+    {
+      "packageName": "com.corepower",
+      "title": "CorePower Yoga On Demand - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/x_mA9pHK-LR9n12dTB1puKIMbVsrveOsk1T5FewCD2CcBSCpzEyBaGVmW5nNZCS2_kcOiBi7OCc15yHvTR99-Q=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.corepower&hl=en_US&gl=US",
+      "description": "Yoga & Fitness"
+    },
+    {
+      "packageName": "com.cosmickids",
+      "title": "Cosmic Kids Yoga - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/VrFBwOjOL1T4uRHQb5Eksw-gs_n85vyKBaVvbw8Ce6dve3eiV8a5dzicau1vd5HbbrV_wg7J2p9rFlC90cjGcDU=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cosmickids&hl=en_US&gl=US",
+      "description": "Fun yoga & mindfulness videos for kids aged 3 to 9, presented by Jaime."
+    },
+    {
+      "packageName": "com.dfwj",
+      "title": "Dance Fitness with Jessica - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/rs-5-pnsqs-qwHTOFNacp16yv-0GNfYd64Wq0M5sRjs9Qqq0LH-ekHBkBdBIZaFYa_D3khT36Q_Vy8WpFlmnR0k=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.dfwj&hl=en_US&gl=US",
+      "description": "Livestream Dance Workouts"
+    },
+    {
+      "packageName": "com.marklauren",
+      "title": "Bodyweight by Mark Lauren - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/P5ROVfv8dXpcEiJ810ML-FVg_xtWKF7-0EEGG0rUb4-N8CbAMNrXOVwD_BUopIw-VP0G9Cd3TelbG852j8gk4g=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.marklauren&hl=en_US&gl=US",
+      "description": "Your Home Fitness Coach"
+    },
+    {
+      "packageName": "com.sleektechnique",
+      "title": "Sleek Technique - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/7rMzzHO48IWtlCYCO5TvRgY-kuPtiyXV-KggLZTWA55bCDv7jO-w1i2jWtDert-DhAxYfNBZ10A7Z6QNbvar=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.sleektechnique&hl=en_US&gl=US",
+      "description": "What are women the world over doing to create a refined, strong, dancer-like bod"
+    },
+    {
+      "packageName": "com.theunderbelly",
+      "title": "The Underbelly - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/T1yoSCYBoLzGqihfZXWCPXYtyvxCz9dMdowhRUM5P-ZAKibE6K5DQpyVIvxgW0XUVIWE2Gb4l9o8vWV0e0l5vg=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.theunderbelly&hl=en_US&gl=US",
+      "description": "Inclusive yoga & meditation for all bodies. Beginner-friendly. Anytime, anywhere"
+    },
+    {
+      "packageName": "com.tinymission.dailyworkoutsfree",
+      "title": "Daily Workouts - Home Fitness - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/xzyunyKxdS-zhcw-TBzy14dHGVWJDLZQT6BM0AnGSaHSG6QqqfyJbe-SOAHn7JJFZ3Z4kvJbOVZaAKVJuowtfPQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.tinymission.dailyworkoutsfree&hl=en_US&gl=US",
+      "description": "Quick 5–30 min home workouts, no gym needed: HIIT, abs, full body & weight loss"
+    },
+    {
+      "packageName": "com.tinymission.dailyyogafree",
+      "title": "Simply Yoga - Home Workouts - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY3hAmoRI5497_rPrGnr2NWEGfPUh7Q6x8KqcxzJSP9wPbBVfZIGcCbc__8TI9eul5UhEQjhgqRNovolx6uHZrKS90xrfk=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.tinymission.dailyyogafree&hl=en_US&gl=US",
+      "description": "Guided yoga at home for beginners to advanced: video flows, classes & challenges"
+    },
+    {
+      "packageName": "de.gymondo.app.gymondo",
+      "title": "Gymondo: Fitness & Nutrition - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/FE9DSF9m4qoHFiWCklB8iqax7ly4d0x3pb3Pn90HmEBayjpGbqJ9-kKIOLIQ8j8C8sNb_FiQzo-nBsxaGXNTgg=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=de.gymondo.app.gymondo&hl=en_US&gl=US",
+      "description": "Workouts & Calorie Tracker in One App – Lose Weight, Build Muscle, Get Fit"
+    },
+    {
+      "packageName": "tv.vhx.fitfusion",
+      "title": "FitFusion Workouts - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/0GS-nSivdkZH3huw9qMZFcEelubbSzrqV_tGnKznCoSGmHU8-ar32ilXXb7ofQDzaAIHGbWVlz9IZ-lW9DhCxw=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=tv.vhx.fitfusion&hl=en_US&gl=US",
+      "description": "The perfect destination for hardcore fitness addicts as well as beginners."
+    },
+    {
+      "packageName": "com.ajnsnewmedia.kitchenstories",
+      "title": "Kitchen Stories: Recipes - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/t6v96c9OZsV8xdedk628aIFIyZfkXZLmO8tFUCDtGQfd37gNqiHbxlVlI97HpnAvtkmzPcSjPtOY-QNQJe6pzg=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.ajnsnewmedia.kitchenstories&hl=en_US&gl=US",
+      "description": "Cooking and baking: tasty and healthy food recipes, cookbook and recipe keeper"
+    },
+    {
+      "packageName": "com.curiosity.curiositystream.androidtv",
+      "title": "Curiosity Stream (TV) - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/d6t7h6eLyCN-6yoiHGKn4igjYbAQGGxIFRE-0t_42e4hMlIAhgpAFIBztilAs5lpEsfK0VzfCoOy9B1J9rMEhQ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.curiosity.curiositystream.androidtv&hl=en_US&gl=US",
+      "description": "Stream HD documentaries on a wide range of subjects, from science to history."
+    },
+    {
+      "packageName": "com.endless.healthyrecipes",
+      "title": "Healthy Recipes Cookbook App - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/4o3N8S5Pq7lRS-TyKTej8bz8i24nj71NHrhjNYuOxe8Btn6stppMGJaorIdtxURY_aY9bA0lMaWtpgHgULXuV5A=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.endless.healthyrecipes&hl=en_US&gl=US",
+      "description": "Explore Healthy Recipes and Tasty Meals! Master food with the Healthy Meal App!"
+    }
+  ]
+}
