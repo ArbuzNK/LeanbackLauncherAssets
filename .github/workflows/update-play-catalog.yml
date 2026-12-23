@@ -30,7 +30,7 @@ jobs:
 
       - name: Commit catalog if changed
         run: |
-          if git diff --quiet -- catalog.json; then
+          if [ -z "$(git status --porcelain -- catalog.json)" ]; then
             echo "Catalog is unchanged."
             exit 0
           fi
