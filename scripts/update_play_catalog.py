@@ -1,12 +1,10 @@
-\
 #!/usr/bin/env python3
-"""Generate catalog.json from Google Play's Android TV storefront.
+"""Generate catalog.json from Google Play TV storefront plus curated TV banners.
 
-The script deliberately fails closed: if Google changes the page structure or
-returns no usable TV app metadata, it does not overwrite the previous catalog.
-Only Python's standard library is required.
+Google Play's public storefront does not expose a reliable public tvBanner URL.
+True TV banners are supplied separately in tv_banners.json; icons are never
+silently relabelled as banners.
 """
-
 from __future__ import annotations
 
 import html
@@ -24,11 +22,10 @@ from urllib.request import Request, urlopen
 
 ROOT = "https://play.google.com"
 STOREFRONT = ROOT + "/store/apps?" + urlencode({
-    "device": "tv",
-    "hl": "en_US",
-    "gl": "US",
+    "device": "tv", "hl": "en_US", "gl": "US"
 })
 OUTPUT = Path("catalog.json")
+BANNERS_FILE = Path("tv_banners.json")
 MAX_APPS = 60
 TIMEOUT = 25
 USER_AGENT = (
@@ -38,7 +35,10 @@ USER_AGENT = (
 PACKAGE_PATTERN = re.compile(
     r"/store/apps/details\?[^\"'<> ]*?id=([A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+)"
 )
-
+ALLOWED_BANNER_PREFIXES = (
+    "https://raw.githubusercontent.com/ArbuzNK/LeanbackLauncherAssets/",
+    "https://play-lh.googleusercontent.com/",
+)
 
 def get_page(url: str) -> str:
     error = None
@@ -57,7 +57,6 @@ def get_page(url: str) -> str:
             if attempt < 2:
                 time.sleep(2 ** attempt)
     raise RuntimeError(f"Request failed for {url}: {error}")
-
 
 class MetadataParser(HTMLParser):
     def __init__(self):
@@ -84,20 +83,13 @@ class MetadataParser(HTMLParser):
         if self.in_title:
             self.title_parts.append(data)
 
-
 def normalize_page(source: str) -> str:
-    return (
-        html.unescape(source)
-        .replace(r"\/", "/")
-        .replace(r"\u003d", "=")
-        .replace(r"\u0026", "&")
-        .replace(r"\u003f", "?")
-    )
-
+    return (html.unescape(source).replace(r"\/", "/")
+            .replace(r"\u003d", "=").replace(r"\u0026", "&")
+            .replace(r"\u003f", "?"))
 
 def discover_packages(source: str) -> list[str]:
-    packages = []
-    seen = set()
+    packages, seen = [], set()
     for match in PACKAGE_PATTERN.finditer(normalize_page(source)):
         package = match.group(1)
         if package not in seen:
@@ -107,16 +99,29 @@ def discover_packages(source: str) -> list[str]:
             break
     return packages
 
-
 def clean(value: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(value)).strip()
 
+def load_banner_map() -> dict[str, str]:
+    if not BANNERS_FILE.is_file():
+        print("INFO: tv_banners.json missing; generating icon-only catalog.")
+        return {}
+    raw = json.loads(BANNERS_FILE.read_text(encoding="utf-8"))
+    if not isinstance(raw, dict):
+        raise RuntimeError("tv_banners.json must map package names to banner URLs")
+    result = {}
+    for package, url in raw.items():
+        if isinstance(package, str) and isinstance(url, str):
+            url = url.strip()
+            if url.startswith(ALLOWED_BANNER_PREFIXES):
+                result[package.strip()] = url
+            else:
+                print(f"WARN: ignored untrusted banner URL for {package}", file=sys.stderr)
+    return result
 
-def get_app(package: str):
+def get_app(package: str, banner_map: dict[str, str]):
     url = ROOT + "/store/apps/details?" + urlencode({
-        "id": package,
-        "hl": "en_US",
-        "gl": "US",
+        "id": package, "hl": "en_US", "gl": "US"
     })
     parser = MetadataParser()
     try:
@@ -124,82 +129,49 @@ def get_app(package: str):
     except Exception as exc:
         print(f"WARN: {package}: {exc}", file=sys.stderr)
         return None
-
     meta = parser.metadata
     title = clean(meta.get("og:title", ""))
     if not title:
         title = clean("".join(parser.title_parts)).split(" - ")[0]
     icon = meta.get("og:image", "")
     description = clean(meta.get("og:description", ""))
-
-    rating_value = (
-        meta.get("ratingvalue")
-        or meta.get("rating")
-        or meta.get("google-play:rating")
-    )
-    try:
-        rating = float(rating_value) if rating_value else None
-    except ValueError:
-        rating = None
-
     if not title or not icon:
         print(f"WARN: incomplete metadata for {package}; skipped", file=sys.stderr)
         return None
-
-    app = {
-        "packageName": package,
-        "title": title,
-        "iconUrl": icon,
-        "playUrl": url,
-    }
+    app = {"packageName": package, "title": title, "iconUrl": icon, "playUrl": url}
     if description:
         app["description"] = description
-    if rating is not None and 0 <= rating <= 5:
-        app["rating"] = rating
+    if package in banner_map:
+        app["bannerUrl"] = banner_map[package]
     return app
 
-
 def main() -> int:
+    banner_map = load_banner_map()
     print(f"Loading TV storefront: {STOREFRONT}")
     packages = discover_packages(get_page(STOREFRONT))
     if not packages:
-        raise RuntimeError(
-            "No TV app links found. Google may have changed the storefront "
-            "response; catalog.json was not modified."
-        )
-
-    print(f"Found {len(packages)} TV app links.")
+        raise RuntimeError("No TV app links found; existing catalog.json was preserved.")
+    print(f"Found {len(packages)} apps; curated TV banners: {len(banner_map)}.")
     apps = []
     for index, package in enumerate(packages, start=1):
         print(f"[{index}/{len(packages)}] {package}")
-        app = get_app(package)
+        app = get_app(package, banner_map)
         if app:
             apps.append(app)
         time.sleep(0.35)
-
     if not apps:
-        raise RuntimeError(
-            "No usable app metadata received; catalog.json was not modified."
-        )
-
+        raise RuntimeError("No usable app metadata; existing catalog.json was preserved.")
     catalog = {
         "schemaVersion": 1,
         "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "source": "Google Play",
-        "device": "tv",
-        "country": "US",
-        "apps": apps,
+        "source": "Google Play", "device": "tv", "country": "US", "apps": apps,
     }
-
     temp_file = OUTPUT.with_suffix(".json.tmp")
-    temp_file.write_text(
-        json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    temp_file.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n",
+                         encoding="utf-8")
     os.replace(temp_file, OUTPUT)
     print(f"Saved {len(apps)} apps to {OUTPUT}")
     return 0
-
 
 if __name__ == "__main__":
     try:
