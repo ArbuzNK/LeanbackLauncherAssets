@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:38:33+00:00",
+  "generatedAt": "2026-12-24T04:33:02+00:00",
   "source": "Google Play",
   "device": "tv",
   "country": "US",
@@ -300,18 +300,11 @@
       "description": "The Weather Network TV App - Your weather when it really matters"
     },
     {
-      "packageName": "com.onepeloton.callisto",
-      "title": "Peloton - Fitness & Workouts - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/tCjB7IdFfDyJTX_o0vG94xVhHJGhGX9THy4s9rxr5dFneyFnFAld-gvoiqlK5Hbn98ARckQen25WUcZEQ3zJ=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.onepeloton.callisto&hl=en_US&gl=US",
-      "description": "Achieve your fitness goals: Strength, cardio & ab workouts at the gym or at home"
-    },
-    {
-      "packageName": "com.fiton.android",
-      "title": "FitOn Workouts & Fitness Plans - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/ZL-SVNiusuQupZyqz5bUxAx3i-Gr6cRwxQs9OV9Sz1AwCSwhecXA5VlYErJiZlRYkYS86Wbo2Y2EvtKnAlZ-=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.fiton.android&hl=en_US&gl=US",
-      "description": "Sweat and get fit with HIIT, barre, cardio, yoga & more"
+      "packageName": "com.equinoxfitness.equinox",
+      "title": "Equinox+ - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/RdLxhDqOvlG73KBXarWl9BHXUp7HCowy3HPaFDI7xkBwAhHTAGrVkCkwI4eQhGGnk6MpUo5F9Z-qfSZwhwUcig=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.equinoxfitness.equinox&hl=en_US&gl=US",
+      "description": "Health & Fitness"
     },
     {
       "packageName": "com.beachbody.bod",
@@ -321,11 +314,11 @@
       "description": "Exercise for health and weight loss- home workout planner (formerly Beachbody)"
     },
     {
-      "packageName": "com.equinoxfitness.equinox",
-      "title": "Equinox+ - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/RdLxhDqOvlG73KBXarWl9BHXUp7HCowy3HPaFDI7xkBwAhHTAGrVkCkwI4eQhGGnk6MpUo5F9Z-qfSZwhwUcig=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.equinoxfitness.equinox&hl=en_US&gl=US",
-      "description": "Health & Fitness"
+      "packageName": "com.fiton.android",
+      "title": "FitOn Workouts & Fitness Plans - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/ZL-SVNiusuQupZyqz5bUxAx3i-Gr6cRwxQs9OV9Sz1AwCSwhecXA5VlYErJiZlRYkYS86Wbo2Y2EvtKnAlZ-=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.fiton.android&hl=en_US&gl=US",
+      "description": "Sweat and get fit with HIIT, barre, cardio, yoga & more"
     },
     {
       "packageName": "com.bodbot.trainer",
@@ -335,46 +328,11 @@
       "description": "The most advanced AI fitness app ever. Intelligent, adaptive workout planning."
     },
     {
-      "packageName": "com.corepower",
-      "title": "CorePower Yoga On Demand - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/x_mA9pHK-LR9n12dTB1puKIMbVsrveOsk1T5FewCD2CcBSCpzEyBaGVmW5nNZCS2_kcOiBi7OCc15yHvTR99-Q=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.corepower&hl=en_US&gl=US",
-      "description": "Yoga & Fitness"
-    },
-    {
-      "packageName": "com.cosmickids",
-      "title": "Cosmic Kids Yoga - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/VrFBwOjOL1T4uRHQb5Eksw-gs_n85vyKBaVvbw8Ce6dve3eiV8a5dzicau1vd5HbbrV_wg7J2p9rFlC90cjGcDU=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.cosmickids&hl=en_US&gl=US",
-      "description": "Fun yoga & mindfulness videos for kids aged 3 to 9, presented by Jaime."
-    },
-    {
-      "packageName": "com.dfwj",
-      "title": "Dance Fitness with Jessica - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/rs-5-pnsqs-qwHTOFNacp16yv-0GNfYd64Wq0M5sRjs9Qqq0LH-ekHBkBdBIZaFYa_D3khT36Q_Vy8WpFlmnR0k=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.dfwj&hl=en_US&gl=US",
-      "description": "Livestream Dance Workouts"
-    },
-    {
-      "packageName": "com.marklauren",
-      "title": "Bodyweight by Mark Lauren - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/P5ROVfv8dXpcEiJ810ML-FVg_xtWKF7-0EEGG0rUb4-N8CbAMNrXOVwD_BUopIw-VP0G9Cd3TelbG852j8gk4g=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.marklauren&hl=en_US&gl=US",
-      "description": "Your Home Fitness Coach"
-    },
-    {
-      "packageName": "com.sleektechnique",
-      "title": "Sleek Technique - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/7rMzzHO48IWtlCYCO5TvRgY-kuPtiyXV-KggLZTWA55bCDv7jO-w1i2jWtDert-DhAxYfNBZ10A7Z6QNbvar=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.sleektechnique&hl=en_US&gl=US",
-      "description": "What are women the world over doing to create a refined, strong, dancer-like bod"
-    },
-    {
-      "packageName": "com.theunderbelly",
-      "title": "The Underbelly - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/T1yoSCYBoLzGqihfZXWCPXYtyvxCz9dMdowhRUM5P-ZAKibE6K5DQpyVIvxgW0XUVIWE2Gb4l9o8vWV0e0l5vg=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.theunderbelly&hl=en_US&gl=US",
-      "description": "Inclusive yoga & meditation for all bodies. Beginner-friendly. Anytime, anywhere"
+      "packageName": "com.onepeloton.callisto",
+      "title": "Peloton - Fitness & Workouts - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/tCjB7IdFfDyJTX_o0vG94xVhHJGhGX9THy4s9rxr5dFneyFnFAld-gvoiqlK5Hbn98ARckQen25WUcZEQ3zJ=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.onepeloton.callisto&hl=en_US&gl=US",
+      "description": "Achieve your fitness goals: Strength, cardio & ab workouts at the gym or at home"
     },
     {
       "packageName": "com.tinymission.dailyworkoutsfree",
@@ -384,13 +342,6 @@
       "description": "Quick 5–30 min home workouts, no gym needed: HIIT, abs, full body & weight loss"
     },
     {
-      "packageName": "com.tinymission.dailyyogafree",
-      "title": "Simply Yoga - Home Workouts - Apps on Google Play",
-      "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY3hAmoRI5497_rPrGnr2NWEGfPUh7Q6x8KqcxzJSP9wPbBVfZIGcCbc__8TI9eul5UhEQjhgqRNovolx6uHZrKS90xrfk=s0-br30",
-      "playUrl": "https://play.google.com/store/apps/details?id=com.tinymission.dailyyogafree&hl=en_US&gl=US",
-      "description": "Guided yoga at home for beginners to advanced: video flows, classes & challenges"
-    },
-    {
       "packageName": "de.gymondo.app.gymondo",
       "title": "Gymondo: Fitness & Nutrition - Apps on Google Play",
       "iconUrl": "https://play-lh.googleusercontent.com/FE9DSF9m4qoHFiWCklB8iqax7ly4d0x3pb3Pn90HmEBayjpGbqJ9-kKIOLIQ8j8C8sNb_FiQzo-nBsxaGXNTgg=s0-br30",
@@ -398,11 +349,60 @@
       "description": "Workouts & Calorie Tracker in One App – Lose Weight, Build Muscle, Get Fit"
     },
     {
+      "packageName": "com.cosmickids",
+      "title": "Cosmic Kids Yoga - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/VrFBwOjOL1T4uRHQb5Eksw-gs_n85vyKBaVvbw8Ce6dve3eiV8a5dzicau1vd5HbbrV_wg7J2p9rFlC90cjGcDU=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.cosmickids&hl=en_US&gl=US",
+      "description": "Fun yoga & mindfulness videos for kids aged 3 to 9, presented by Jaime."
+    },
+    {
+      "packageName": "com.tinymission.dailyyogafree",
+      "title": "Simply Yoga - Home Workouts - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphY3hAmoRI5497_rPrGnr2NWEGfPUh7Q6x8KqcxzJSP9wPbBVfZIGcCbc__8TI9eul5UhEQjhgqRNovolx6uHZrKS90xrfk=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.tinymission.dailyyogafree&hl=en_US&gl=US",
+      "description": "Guided yoga at home for beginners to advanced: video flows, classes & challenges"
+    },
+    {
+      "packageName": "com.dfwj",
+      "title": "Dance Fitness with Jessica - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/rs-5-pnsqs-qwHTOFNacp16yv-0GNfYd64Wq0M5sRjs9Qqq0LH-ekHBkBdBIZaFYa_D3khT36Q_Vy8WpFlmnR0k=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.dfwj&hl=en_US&gl=US",
+      "description": "Livestream Dance Workouts"
+    },
+    {
+      "packageName": "com.corepower",
+      "title": "CorePower Yoga On Demand - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/x_mA9pHK-LR9n12dTB1puKIMbVsrveOsk1T5FewCD2CcBSCpzEyBaGVmW5nNZCS2_kcOiBi7OCc15yHvTR99-Q=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.corepower&hl=en_US&gl=US",
+      "description": "Yoga & Fitness"
+    },
+    {
       "packageName": "tv.vhx.fitfusion",
       "title": "FitFusion Workouts - Apps on Google Play",
       "iconUrl": "https://play-lh.googleusercontent.com/0GS-nSivdkZH3huw9qMZFcEelubbSzrqV_tGnKznCoSGmHU8-ar32ilXXb7ofQDzaAIHGbWVlz9IZ-lW9DhCxw=s0-br30",
       "playUrl": "https://play.google.com/store/apps/details?id=tv.vhx.fitfusion&hl=en_US&gl=US",
       "description": "The perfect destination for hardcore fitness addicts as well as beginners."
+    },
+    {
+      "packageName": "com.sleektechnique",
+      "title": "Sleek Technique - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/7rMzzHO48IWtlCYCO5TvRgY-kuPtiyXV-KggLZTWA55bCDv7jO-w1i2jWtDert-DhAxYfNBZ10A7Z6QNbvar=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.sleektechnique&hl=en_US&gl=US",
+      "description": "What are women the world over doing to create a refined, strong, dancer-like bod"
+    },
+    {
+      "packageName": "com.marklauren",
+      "title": "Bodyweight by Mark Lauren - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/P5ROVfv8dXpcEiJ810ML-FVg_xtWKF7-0EEGG0rUb4-N8CbAMNrXOVwD_BUopIw-VP0G9Cd3TelbG852j8gk4g=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.marklauren&hl=en_US&gl=US",
+      "description": "Your Home Fitness Coach"
+    },
+    {
+      "packageName": "com.theunderbelly",
+      "title": "The Underbelly - Apps on Google Play",
+      "iconUrl": "https://play-lh.googleusercontent.com/T1yoSCYBoLzGqihfZXWCPXYtyvxCz9dMdowhRUM5P-ZAKibE6K5DQpyVIvxgW0XUVIWE2Gb4l9o8vWV0e0l5vg=s0-br30",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.theunderbelly&hl=en_US&gl=US",
+      "description": "Inclusive yoga & meditation for all bodies. Beginner-friendly. Anytime, anywhere"
     },
     {
       "packageName": "com.ajnsnewmedia.kitchenstories",
