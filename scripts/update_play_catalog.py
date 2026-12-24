@@ -22,7 +22,7 @@ from urllib.request import Request, urlopen
 
 ROOT = "https://play.google.com"
 STOREFRONT = ROOT + "/store/apps?" + urlencode({
-    "device": "tv", "hl": "en_US", "gl": "US"
+    "device": "tv", "hl": "ru_RU", "gl": "US"
 })
 OUTPUT = Path("catalog.json")
 BANNERS_FILE = Path("tv_banners.json")
